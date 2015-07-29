@@ -1,5 +1,5 @@
 Silksmith publishes .silk packages on nexus via gradles publishing extension. There are already some package published here https://bintray.com/silksmith-io/silk (some externs might need some more love)
-
+# Setup
 ```
 apply plugin: 'maven-publish'
 publishing {
@@ -12,9 +12,9 @@ publishing {
 }
 ```
 
-#### Publishing third party libraries
+# Publishing third party libraries
 Silksmith comes with two helper class to package existing libraries like jQuery, Bootstrap etc.
-#####DownloadFiles Task
+## DownloadFiles Task
 If the library is provided somewhere in the web to download, you can define a download task and use its output as source dir.
 ````
 task download(type: io.silksmith.task.DownloadFiles) {
@@ -30,7 +30,7 @@ silksmith.source {
 }
 pack.dependsOn download
 ```
-#####GitFiles Task
+## GitFiles Task
 Very often the library resource is provided via a git repository, especially all libraries available via bower. Therefore you can use the *GitFiles* Task to specifiy the repo and the branch/tag/commit you want to checkout and also use its output as source directory
 
 ```
@@ -49,14 +49,16 @@ silksmith.source {
     }
 }
 ```
-####Version
+# Version
 Since many packages may be 3rd party libraries but will come with externs we typically use the libraries version for the package plus a kind of build indicator to distingiuish fixes/updates on the externs e.g.:
 ```
 version = "1.11.2+smith.1"
 version = "1.11.2+smith.3"
 ...
 ```
-####Internal structure of .silk packages
+# Licensing
+TBD
+# Internal structure of .silk packages
 
 ```
 my-package-1.0.1+smith.0.silk/
