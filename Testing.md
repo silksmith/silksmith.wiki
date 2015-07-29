@@ -23,7 +23,7 @@ describe("sample.App", function(){
   });
 });
 ```
-Silksmith comes with a builtin mocha test runner, so you can run ``` gradle testJS ```, which will start a browser and run the tests. In the current version, the test server uses the same port as the develop server so make sure you are not running ```server``` while executing ```testIS```.
+Silksmith comes with a builtin mocha test runner, so you can run ``` gradle testJS ```, which will start a browser and run the tests. In the current version, the test server uses the same port as the develop server so make sure you are not running ```server``` while executing ```testJS```.
 To run the server in watch mode, append ```-Pwatch```.
 
 
