@@ -22,7 +22,7 @@ src/main/externs - Externs for static JS libraries
 src/main/scss - Sass Sources in SCSS syntax
 ```
 
-If you want to package 3rd party libs like jQuery, underscore etc. don't copy them manually to the ```src/main/statics```, see the [section on third-party libraries](#publishing-third-party-libraries) instead.
+If you want to package 3rd party libs like jQuery, underscore etc. don't copy them manually to the ```src/main/statics```, see the [section on third-party libraries](https://github.com/silksmith/silksmith/wiki/Publishing#publishing-third-party-libraries) instead.
 
 
 ### JavaScript
