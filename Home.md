@@ -4,7 +4,9 @@
 
 # Setup
 
-See this sample app to get started https://github.com/silksmith/sample-app or this todo app https://github.com/silksmith/silksmith-todo-sample
+See these two sample web apps to get started 
+- https://github.com/silksmith/sample-app
+- https://github.com/silksmith/silksmith-todo-sample
 
 ## build.gradle
 ```
