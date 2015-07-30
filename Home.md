@@ -86,10 +86,8 @@ The main configuration is named ```web``` and for tests you can use ```testWeb``
 ```
 repositories {
     maven { 
-    	jcenter() // or mavenCentral() - currently needed to run the sass part via jruby
-    	
     	url="http://dl.bintray.com/silksmith-io/silk" // here are some silk packages on bintray
-    } 
+    }
 }
 
 dependencies {
