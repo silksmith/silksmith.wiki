@@ -10,7 +10,7 @@ See this sample app to get started https://github.com/silksmith/sample-app or th
 ```
 
 plugins {
-	id "io.silksmith.plugin" version "0.6.0"
+	id "io.silksmith.plugin" version "0.6.2"
 }
 ```
 
