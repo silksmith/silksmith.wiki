@@ -12,6 +12,8 @@ See this sample app to get started https://github.com/silksmith/sample-app or th
 plugins {
 	id "io.silksmith.plugin" version "0.6.0"
 }
+```
+
 ## Sources
 ```
 src/main/js - Closure JS
@@ -19,9 +21,10 @@ src/main/statics - Static Elements
 src/main/externs - Externs for static JS libraries
 src/main/scss - Sass Sources in SCSS syntax
 ```
+
 If you want to package 3rd party libs like jQuery, underscore etc. don't copy them manually to the ```src/main/statics```, see the [section on third-party libraries](#publishing-third-party-libraries) instead.
 
-```
+
 ### JavaScript
 
 #### Dev
