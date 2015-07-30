@@ -1,7 +1,8 @@
-#Requirements
+# Requirements
 - [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 - [Gradle 2.5](http://gradle.org/)
-#Setup
+
+# Setup
 
 See this sample app to get started https://github.com/silksmith/sample-app or this todo app https://github.com/silksmith/silksmith-todo-sample
 
