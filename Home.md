@@ -93,8 +93,8 @@ repositories {
 }
 
 dependencies {
-    web "io.silksmith.libs:closure-base:1.0.0+smith.+" //goog lib (required)
-    web "io.silksmith.libs:bootstrap-sass:3.3.3+smith.+" //lets use the sass sources of bootstrap
-    web "io.silksmith.libs:jquery:1.11.2+smith.+" //jquery 
+    web "io.silksmith.libs:closure-base:v20150730" //goog lib (required)
+    web "io.silksmith.libs:bootstrap-sass:3.3.5+smith.1" //lets use the sass sources of bootstrap
+    web "io.silksmith.libs:jquery:2.1.4+smith.1" //jquery 
 }
 ```
