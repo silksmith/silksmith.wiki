@@ -57,7 +57,38 @@ version = "1.11.2+smith.3"
 ...
 ```
 # Licensing
-TBD
+There are several things you can do to mention a license for the different sources
+
+Name the license in the silk.json and also if it is a third party reference the origin:
+```
+pack.manifest {
+    metainfo {
+        scss {
+            license = 'MIT'
+            origin "https://example.org/.."
+        }
+        statics {
+            license = 'Apache-2.0'
+            origin "https://github.com/..."
+        }
+        externs {
+            license = 'FooBar Licsene'
+            origin "https://github.com/..."
+        }
+    }
+}
+```
+
+You can also bundle the license file in the package itself, they then can be found in the packages license folder:
+
+```
+pack.scssLicense {
+    from "$myGitFileTask.outputs.files.singleFile/LICENSE"
+}
+pack.externsLicense {
+    from file("myLicense.txt")
+}
+```
 # Internal structure of .silk packages
 
 ```
