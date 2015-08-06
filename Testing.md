@@ -2,6 +2,7 @@
 Like in other builds in gradle there is also a test configuration ```testWeb``` that extends the ```web``` configuration. So if you need to include test libraries like chai or sinon you can add them via the test configuration
 ```
 dependencies {
+    testWeb "io.silksmith.libs:mocha:2.2.5+smith.1" //required
     testWeb "io.silksmith.libs:chai:1.10.0+smith.0"
     testWeb "io.silksmith.libs:sinon:1.12.1+smith.0"
     testWeb "io.silksmith.libs:sinon-chai:2.6.0+smith.0"
