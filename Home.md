@@ -65,7 +65,7 @@ In your ```index.html```
 </body>
 </html>
 ```
-For the CSS you can refer to any of your output css, so ifb you have ```my-style.scss``` you can use ```my-style.css```. Currently for the JS part you need to include the ```${project.name}.js```
+For the CSS you can refer to any of your output css, so if you have ```my-style.scss``` you can use ```my-style.css```. Currently for the JS part you need to include the ```${project.name}.js```
 
 
 Serve the directory that contains the ```index.html```. The built-in server will provide all the js sources and will run sass in watch mode inside.
