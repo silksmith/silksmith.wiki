@@ -34,7 +34,7 @@ To compile the application specify the "entryPoint" in for the closureCompileJS 
 
 ```
 closureCompileJS {
-	entyPoint = "my.app.main"
+	entryPoint = "my.app.main"
 }
 ```
 
